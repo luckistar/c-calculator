@@ -1,0 +1,12 @@
+# Windows executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# VS Code settings folder
+.vscode/
+
+# Build folders (if any)
+.build/
